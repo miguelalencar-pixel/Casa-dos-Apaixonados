@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário - Romances</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+     <header>
+  <nav class="navbar navbar-expand-lg navbar-dark ">
+    <div class="container">
+      
+      <!-- LOGO / NOME DA MARCA -->
+      <a class="navbar-brand" href="index.html">Casa dos Apaixonados</a>
+
+      <!-- BOTÃO MOBILE -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- LINKS DO MENU -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="livrosDropdown" role="button" data-bs-toggle="dropdown">
+              Livros
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="livrosDropdown">
+              <li><a class="dropdown-item" href="livros.html#amor">Um Amor para Recordar</a></li>
+              <li><a class="dropdown-item" href="livros.html#john">Meu Querido John</a></li>
+              <li><a class="dropdown-item" href="livros.html#ventos">O Morro dos Ventos Uivantes</a></li>
+              <li><a class="dropdown-item" href="livros.html#orgulho">Orgulho e Preconceito</a></li>
+            </ul>
+          </li>
+          
+          <li class="nav-item"><a class="nav-link" href="formulário.html">Formulário</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+        </ul>
+
+        <!-- LOGO À DIREITA -->
+        <img src="img/CASA.png" alt="Logo" class="ms-auto" style="width: 100px;">
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+     <main class="contato-container">
+        <h1>Fale Conosco</h1>
+        <p>Se você tiver dúvidas, sugestões ou quiser enviar uma mensagem, preencha o formulário abaixo:</p>
+
+        <form class="form-contato" action="#" method="post">
+            
+            <label for="nome">Seu nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">Seu e-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <label for="assunto">Assunto:</label>
+            <input type="text" id="assunto" name="assunto" placeholder="Descreva o assunto da mensagem" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" rows="6" required></textarea>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </main>
+
+    <footer class="footer text-center">
+    © 2025 — Miguel e Laura
+</footer>
+
+</body>
+</html>

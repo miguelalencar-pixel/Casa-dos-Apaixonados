@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="home.html">
+</head>
+<body>
+    <div class="login-container">
+        <h1>Faça o login</h1>
+        <form action="home.html" class="login-form">        
+            <div class="input-group">
+                <label for="usuario">Usuário:</label>
+                <input type="text" id="usuario" name="usuario" required>
+            </div>
+            <div class="input-group">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+            <button class="entrar" onclick="window.location.href='home.html';">Entrar</button>
+        </form>
+    </div>
+</body>
+</html>
+
+<!--A tag <form> cria um formulário interativo. Ela define a estrutura onde 
+o usuário irá inserir dados (no caso, o nome de usuário e a senha).-->
+
+<!--action="home.html": Este atributo define para onde os dados do formulário serão enviados quando o usuário clicar no botão "Entrar".
+ No caso, os dados serão enviados para home.html. Como você provavelmente quer um comportamento mais realista (autenticação de usuário), esse atributo
+ poderia ser configurado para enviar os dados a um servidor.-->  
+
+ <!--method="POST": Define que os dados do formulário serão enviados usando o método POST, 
+ que é mais seguro para o envio de informações confidenciais como senha (o que seria o caso aqui).-->
+
+<!--required: Esse atributo torna o campo obrigatório, ou seja, o formulário não será enviado sem que o usuário preencha esse campo.-->
+
+<!--A tag <button> cria um botão que o usuário pode clicar. O tipo submit faz com que o formulário seja enviado quando o botão for pressionado.
+class="entrar": Aplica o estilo de botão definido no CSS.
+O texto "Entrar" é o que aparece dentro do botão, indicando a ação.-->

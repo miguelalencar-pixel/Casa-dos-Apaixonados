@@ -1,0 +1,80 @@
+/* Resetando margens e padding para uma base uniforme */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*box-sizing: border-box;: Faz com que o cálculo de
+     largura e altura de um elemento inclua as bordas e o preenchimento dentro das dimensões definidas (em vez de adicioná-los por fora) */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(img/2810e8447fa805f4d92009bccf18656c.jpg);
+    background-repeat: no-repeat;   /* Evita que a imagem se repita */
+     background-size: cover;         /* Ajusta a imagem para cobrir toda a área */
+    display: flex; /*display: flex;: Usando o modelo Flexbox, que é um sistema 
+    de layout que facilita o alinhamento de elementos dentro de um contêiner. Aqui ele é usado para centralizar o conteúdo. */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 30px; /*padding: 30px;: Adiciona 30px de espaço interno em todas
+     as direções dentro do contêiner, criando uma área confortável para o conteúdo (como o formulário). */
+    border-radius: 8px; /*Adiciona bordas arredondadas*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column; /*Organiza os itens dentro do formulário em coluna, ou seja, os campos de entrada e o botão serão empilhados verticalmente.*/
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.input-group input:focus {
+    border-color: rgb(216, 59, 59);
+    outline: none; /*outline é uma linha que é desenhada ao redor do elemento quando ele está em foco*/
+}
+
+button.entrar {
+    background-color: #b30000;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer; /*pointer faz o cursor mudar para uma mãozinha (indicando que o botão é clicável).*/
+    transition: background-color 0.3s;
+}
+
+button.entrar:hover {
+    background-color: #b30000;
+}

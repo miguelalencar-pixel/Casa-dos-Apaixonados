@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Romances</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="formulário.html">
+      <link rel="stylesheet" href="index.html">
+      <link rel="stylesheet" href="livros.html">
+      <link rel="stylesheet" href="sobre.html">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+ <header>
+  <nav class="navbar navbar-expand-lg navbar-dark ">
+    <div class="container">
+      
+      <!-- LOGO / NOME DA MARCA -->
+      <a class="navbar-brand" href="index.html">Casa dos Apaixonados</a>
+
+      <!-- BOTÃO MOBILE -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- LINKS DO MENU -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="livrosDropdown" role="button" data-bs-toggle="dropdown">
+              Livros
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="livrosDropdown">
+              <li><a class="dropdown-item" href="livros.html#amor">Um Amor para Recordar</a></li>
+              <li><a class="dropdown-item" href="livros.html#john">Meu Querido John</a></li>
+              <li><a class="dropdown-item" href="livros.html#ventos">O Morro dos Ventos Uivantes</a></li>
+              <li><a class="dropdown-item" href="livros.html#orgulho">Orgulho e Preconceito</a></li>
+            </ul>
+          </li>
+          
+          <li class="nav-item"><a class="nav-link" href="formulário.html">Formulário</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+        </ul>
+
+        <!-- LOGO À DIREITA -->
+        <img src="img/CASA.png" alt="Logo" class="ms-auto" style="width: 100px;">
+      </div>
+
+    </div>
+  </nav>
+</header>
+<!-- CARROSSEL (Home) -->
+<div id="indexCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://picsum.photos/1200/420?random=15" class="d-block w-100" alt="Um Amor para Recordar">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Um Amor para Recordar</h5>
+        <p>História tocante de amor e transformação.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1200/420?random=12" class="d-block w-100" alt="Meu Querido John">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Meu Querido John</h5>
+        <p>História cujo amor é colocado à prova pelas escolhas.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1200/420?random=13" class="d-block w-100" alt="O Morro dos Ventos Uivantes">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>O Morro dos Ventos Uivantes</h5>
+        <p>Amor e vingança em uma paixão obsessiva.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1200/420?random=14" class="d-block w-100" alt="Orgulho e Preconceito">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Orgulho e Preconceito</h5>
+        <p>Como um amor verdadeiro supera mal-entendidos ?.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#indexCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#indexCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+  <!-- CARDS (Grid responsivo) -->
+<section class="container my-5">
+  <h2 class="mb-4 text-center">Destaques</h2>
+  <br>
+  <div class="row g-4">
+    <!-- cada card ocupa col-12 em xs, col-6 em sm, col-3 em md+ -->
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card h-100">
+        <img src="img/1.png" class="card-img-top" alt="Um Amor para Recordar">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Um Amor para Recordar</h5>
+          <p class="card-text">Romance emocionante sobre amor e redenção.</p>
+          <a href="livros.html#amor" class="btn btn-primary mt-auto">Ler mais</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card h-100">
+        <img src="img/2.png" class="card-img-top" alt="Meu Querido John">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Meu Querido John</h5>
+          <p class="card-text">Tragicamente belo — escrita de Nicholas Sparks.</p>
+          <a href="livros.html#john" class="btn btn-primary mt-auto">Ler mais</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card h-100">
+        <img src="img/4.png" class="card-img-top" alt="O Morro dos Ventos Uivantes">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">O Morro dos Ventos Uivantes</h5>
+          <p class="card-text">Clássico intenso de paixões e vingança.</p>
+          <a href="livros.html#ventos" class="btn btn-primary mt-auto">Ler mais</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3">
+      <div class="card h-100">
+        <img src="img/71Xta4Nf7uL._UF1000,1000_QL80_.jpg" class="card-img-top" alt="Orgulho e Preconceito">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Orgulho e Preconceito</h5>
+          <p class="card-text">Jane Austen: ironia, sociedade e romance.</p>
+          <a href="livros.html#orgulho" class="btn btn-primary mt-auto">Ler mais</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class=" text-white text-center py-3">
+  © 2025 — Miguel e Laura
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+ 
+  
+  
+  
+ 
+  
+  
+ 
